@@ -1,4 +1,4 @@
-# CoT Interpretability - MSc Research Capstone
+# CoT Interpretability - MSc Research Thesis
 
 **Author:** Elad Moshe - IE Madrid MSc Computer Science (2026)
 
