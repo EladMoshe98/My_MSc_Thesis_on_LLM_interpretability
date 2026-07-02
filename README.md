@@ -40,7 +40,7 @@ deliverables/    Final thesis paper, scientific poster, and defense presentation
 
 ## Model
 
-All experiments use **Gemma-3** via TransformerLens / SAELens.
+All experiments use **Gemma-2 and Gemma-3** via TransformerLens / SAELens.
 
 ## License
 
